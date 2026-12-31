@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Matthew Ayanfeoluwa Daniel | Engineer, Developer & Innovator</title>
+
+  <meta name="description" content="The personal portfolio of Matthew Ayanfeoluwa Daniel, a Mechanical Engineering student, web developer and aspiring innovator at the University of Ilorin.">
+
+  <meta name="keywords" content="Matthew Daniel, Mechanical Engineering, Web Developer, University of Ilorin, Technology, Innovation">
+
+  <meta name="author" content="Matthew Ayanfeoluwa Daniel">
+  <meta name="theme-color" content="#080d18">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #080d18;
+      color: #f5f7ff;
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 13, 24, 0.94);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid #1d2940;
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: #548bff;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+      font-size: 14px;
+      color: #aeb9ce;
+    }
+
+    .nav-links a:hover {
+      color: #548bff;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      align-items: center;
+      gap: 70px;
+    }
+
+    .eyebrow {
+      color: #73a0ff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: #548bff;
+    }
+
+    .hero-description {
+      color: #aeb9ce;
+      max-width: 570px;
+      font-size: 17px;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: #548bff;
+      color: #080d18;
+    }
+
+    .btn-primary:hover {
+      background: #79a4ff;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border: 1px solid #35445f;
+      color: #fff;
+    }
+
+    .btn-outline:hover {
+      border-color: #548bff;
+      color: #73a0ff;
+    }
+
+    .profile-frame {
+      width: 100%;
+      max-width: 350px;
+      aspect-ratio: 4 / 5;
+      margin: auto;
+      border: 1px solid #31548f;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #172b50, #101a2e);
+      box-shadow: 0 20px 70px rgba(49, 104, 209, 0.13);
+    }
+
+    .profile-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    section {
+      padding: 95px 0;
+      border-top: 1px solid #172238;
+    }
+
+    .section-label {
+      color: #548bff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(30px, 4vw, 43px);
+      margin-bottom: 22px;
+      letter-spacing: -1.5px;
+    }
+
+    .section-intro {
+      color: #aeb9ce;
+      max-width: 680px;
+      margin-bottom: 40px;
+    }
+
+    .about-text {
+      max-width: 800px;
+      color: #b6c0d1;
+      font-size: 16px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #101827;
+      border: 1px solid #202d43;
+      border-radius: 12px;
+      padding: 27px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      border-color: #548bff;
+      transform: translateY(-5px);
+    }
+
+    .card-icon {
+      font-size: 27px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aeb9ce;
+      font-size: 14px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      padding: 10px 17px;
+      border: 1px solid #263750;
+      background: #101827;
+      color: #c9d7f3;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .project-link {
+      display: inline-block;
+      color: #73a0ff;
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 20px;
+    }
+
+    .achievement-card {
+      border-left: 3px solid #548bff;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #132344, #101827);
+      border: 1px solid #284574;
+      border-radius: 16px;
+      padding: 45px;
+      text-align: center;
+    }
+
+    .contact-box p {
+      color: #b6c0d1;
+      margin: 15px auto 25px;
+      max-width: 550px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .socials a {
+      color: #b6c0d1;
+      font-size: 14px;
+    }
+
+    .socials a:hover {
+      color: #73a0ff;
+    }
+
+    footer {
+      border-top: 1px solid #172238;
+      padding: 27px 0;
+      text-align: center;
+      color: #78869f;
+      font-size: 13px;
+    }
+
+    @media (max-width: 800px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .profile-frame {
+        max-width: 290px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #101827;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid #263750;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .contact-box {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">MATTHEW<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+
+      <div>
+        <p class="eyebrow">Engineer in the making • Developer • Innovator</p>
+
+        <h1>
+          Matthew<br>
+          Ayanfeoluwa <span>Daniel.</span>
+        </h1>
+
+        <p class="hero-description">
+          Exploring the intersection of engineering, technology and innovation.
+          Learning, building and creating solutions that can make a difference.
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="profile-frame">
+        <!-- Replace this with your actual photograph -->
+        <img src="matthew.jpg" alt="Portrait of Matthew Ayanfeoluwa Daniel">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <p class="section-label">01 / About</p>
+      <h2 class="section-title">A curious mind. A builder's mindset.</h2>
+
+      <p class="about-text">
+        I'm Matthew Ayanfeoluwa Daniel, a Mechanical Engineering student
+        at the University of Ilorin, Nigeria, with a growing interest in
+        technology, web development and innovation.
+
+        <br><br>
+
+        My curiosity about science, mathematics and how things work has
+        shaped my journey. Beyond the classroom, I enjoy building digital
+        experiences, exploring new technologies and developing ideas into
+        practical solutions.
+
+        <br><br>
+
+        I believe learning should lead to creation. My goal is to keep
+        developing the knowledge and skills needed to solve meaningful
+        problems and contribute to the future of engineering and technology.
+      </p>
+    </div>
+  </section>
+
+  <section id="interests">
+    <div class="container">
+      <p class="section-label">02 / What I Explore</p>
+      <h2 class="section-title">Areas of interest.</h2>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Mechanical Engineering</h3>
+          <p>
+            Exploring machines, mechanical systems, design, energy
+            and engineering solutions.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">💻</div>
+          <h3>Technology & Development</h3>
+          <p>
+            Building websites, learning programming and using
+            technology to create useful digital experiences.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">💡</div>
+          <h3>Innovation & Entrepreneurship</h3>
+          <p>
+            Developing ideas, exploring opportunities and thinking
+            about solutions to real-world problems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <p class="section-label">03 / Skills</p>
+      <h2 class="section-title">Tools I work with.</h2>
+
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Node.js</span>
+        <span class="skill">Git</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">VS Code</span>
+        <span class="skill">Problem Solving</span>
+        <span class="skill">Web Development</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <p class="section-label">04 / Selected Work</p>
+      <h2 class="section-title">Things I've built.</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>YEMS E-commerce Website</h3>
+          <p>
+            An e-commerce platform project for YEMS Beauty and
+            YEMS Packaging, featuring separate business experiences.
+          </p>
+          <span class="project-link">Web Development • Client Project</span>
+        </div>
+
+        <div class="card">
+          <h3>Personal Brand Website</h3>
+          <p>
+            This website — a central place to document my journey,
+            projects, interests and professional growth.
+          </p>
+          <span class="project-link">Personal Project</span>
+        </div>
+
+        <div class="card">
+          <h3>More Projects Coming</h3>
+          <p>
+            Exploring new ideas and developing projects across
+            engineering, technology and innovation.
+          </p>
+          <span class="project-link">Work in Progress</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="container">
+      <p class="section-label">05 / Milestones</p>
+      <h2 class="section-title">Achievements & Recognition.</h2>
+
+      <div class="cards">
+        <div class="card achievement-card">
+          <h3>NSBE Freshers' Quiz Winner</h3>
+          <p>
+            Winner of the National Society of Black Engineers
+            freshers' quiz.
+          </p>
+        </div>
+
+        <div class="card achievement-card">
+          <h3>JAMB Achievement</h3>
+          <p>
+            Scored 332/400 in JAMB and ranked third in my set.
+          </p>
+        </div>
+
+        <div class="card achievement-card">
+          <h3>Mathematics Competition</h3>
+          <p>
+            Ranked among the top 40 in a state mathematics
+            competition organised by the Mathematics Association of Nigeria.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <p class="section-label">06 / Contact</p>
+        <h2 class="section-title">Let's connect.</h2>
+
+        <p>
+          Interested in engineering, technology, innovation or
+          collaborating on meaningful projects? Feel free to connect.
+        </p>
+
+        <div class="socials">
+          <a href="https://github.com/danielmatthew2283-byte" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://x.com/Matthew_dann1" target="_blank" rel="noopener noreferrer">X ↗</a>
+          <a href="https://www.instagram.com/matthew_daniel01/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> Matthew Ayanfeoluwa Daniel. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("active");
+    });
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
